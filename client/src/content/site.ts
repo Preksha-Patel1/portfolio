@@ -60,9 +60,8 @@ export const GALLERY_IMAGES: GalleryImage[] = [
 
 export const HERO_ROLES = [
   'Computer Engineering Student',
-  'Full Stack Developer',
-  'Backend Developer',
-  'Software Engineer in the Making',
+  'Full-Stack Developer',
+  'Backend Engineering',
 ] as const;
 
 export const ABOUT_CODE_LINES = [
