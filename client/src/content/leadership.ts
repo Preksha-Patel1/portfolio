@@ -1,0 +1,45 @@
+export const LEADERSHIP_CONTENT = {
+  id: 'leadership',
+  index: '05',
+  eyebrow: 'Leadership & Achievements',
+  heading: 'Community, events & hackathons.',
+  intro: 'Contributing beyond coursework—mentoring peers, shipping campus platforms, and prototyping under pressure.',
+  items: [
+    {
+      id: 'encode',
+      number: '01',
+      title: 'Web Development Head — Encode',
+      context: 'Computer Science Club, PDEU',
+      category: 'Leadership',
+      bullets: [
+        'Leading web development initiatives.',
+        'Mentoring members in full-stack development.',
+        'Developed and delivered the official website for SEQUENCE 2026, an international event hosted at PDEU.',
+      ],
+    },
+    {
+      id: 'hackout',
+      number: '02',
+      title: 'HackOut Hackathon',
+      context: 'DAIICT',
+      category: 'Hackathon',
+      bullets: ['Collaborated in a team to prototype solutions under strict time constraints.'],
+    },
+    {
+      id: 'sih',
+      number: '03',
+      title: 'Smart India Hackathon',
+      context: 'National-level challenge',
+      category: 'Hackathon',
+      bullets: ['Participated in the national-level challenge, contributing to idea generation and design.'],
+    },
+    {
+      id: 'campus-ambassador',
+      number: '04',
+      title: 'Campus Ambassador',
+      context: 'IIT Gandhinagar',
+      category: 'Representation',
+      bullets: ['Represented IIT Gandhinagar on campus.'],
+    },
+  ],
+} as const;

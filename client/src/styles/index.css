@@ -1,0 +1,87 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html {
+    background-color: #050B18;
+    color: #F8FAFC;
+    font-family: 'Inter', 'Instrument Sans Variable', system-ui, sans-serif;
+    scroll-behavior: smooth;
+    color-scheme: dark;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+
+  body {
+    background-color: #050B18;
+    color: #F8FAFC;
+    overflow-x: clip;
+    font-size: 16px;
+    line-height: 1.65;
+  }
+
+  section[id] {
+    scroll-margin-top: 5rem;
+  }
+
+  :focus-visible {
+    outline: 2px solid #60A5FA;
+    outline-offset: 2px;
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    html {
+      scroll-behavior: auto;
+    }
+  }
+}
+
+.section-title {
+  font-family: 'Playfair Display', Georgia, serif;
+  font-size: clamp(2rem, 4vw, 2.85rem);
+  font-weight: 600;
+  line-height: 1.15;
+  letter-spacing: -0.02em;
+  color: #F8FAFC;
+}
+
+.portfolio-card {
+  background-color: #0F1A30;
+  border: 1px solid #243656;
+  border-radius: 14px;
+  transition: border-color 220ms ease, transform 220ms ease, box-shadow 220ms ease;
+}
+
+.portfolio-card:hover {
+  border-color: #60A5FA;
+  box-shadow: 0 12px 32px rgba(2, 8, 22, 0.45);
+}
+
+.editor-shell {
+  background-color: #070F20;
+  border: 1px solid #243656;
+  border-radius: 14px;
+  overflow: hidden;
+  box-shadow: 0 24px 60px rgba(2, 8, 22, 0.55);
+}
+
+.editor-bar {
+  background-color: #0D182F;
+  border-bottom: 1px solid #243656;
+}
+
+.hero-glow {
+  background: radial-gradient(
+    ellipse 58% 48% at 72% 24%,
+    rgba(96, 165, 250, 0.14),
+    transparent 70%
+  );
+}
+
+.hero-dots {
+  background-image: radial-gradient(rgba(148, 163, 184, 0.2) 1px, transparent 1px);
+  background-size: 28px 28px;
+  mask-image: radial-gradient(ellipse 70% 70% at 50% 40%, #000 35%, transparent 100%);
+  -webkit-mask-image: radial-gradient(ellipse 70% 70% at 50% 40%, #000 35%, transparent 100%);
+}

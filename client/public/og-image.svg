@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" width="1200" height="630">
+  <rect width="1200" height="630" fill="#070709" />
+  <g stroke="#20222B" stroke-width="1">
+    <line x1="120" y1="0" x2="120" y2="630" />
+    <line x1="360" y1="0" x2="360" y2="630" />
+    <line x1="600" y1="0" x2="600" y2="630" />
+    <line x1="840" y1="0" x2="840" y2="630" />
+    <line x1="1080" y1="0" x2="1080" y2="630" />
+    <line x1="0" y1="150" x2="1200" y2="150" />
+    <line x1="0" y1="315" x2="1200" y2="315" />
+    <line x1="0" y1="480" x2="1200" y2="480" />
+  </g>
+  <path d="M120 0 L120 630" stroke="#5EEAD4" stroke-width="2" />
+  <circle cx="120" cy="150" r="5" fill="#5EEAD4" />
+  <circle cx="120" cy="315" r="5" fill="#5EEAD4" />
+  <circle cx="120" cy="480" r="5" fill="#5EEAD4" />
+  <text x="176" y="160" fill="#8F929E" font-family="ui-monospace, monospace" font-size="22" letter-spacing="2">PREKSHA SAMIK PATEL · AHMEDABAD, INDIA</text>
+  <text x="176" y="290" fill="#F5F3EE" font-family="system-ui, sans-serif" font-size="50" font-weight="700">Building intelligent systems.</text>
+  <text x="176" y="362" fill="#F5F3EE" font-family="system-ui, sans-serif" font-size="50" font-weight="700">Engineering meaningful experiences.</text>
+  <text x="176" y="486" fill="#5EEAD4" font-family="ui-monospace, monospace" font-size="24">RideSync  ·  SmartCare  ·  VideoQuery</text>
+</svg>
